@@ -10,8 +10,7 @@
 body {
     width: 100%;
     max-width: 1440px;
-    margin: 0 auto;
-}
+    margin: 0 auto;}
 
 .container {
     width: 100%;
@@ -19,7 +18,7 @@ body {
     margin: 0 auto;
 }
 
-button:hover{
+button:hover {
     cursor: pointer;
     opacity: 0.8;
 }
@@ -139,13 +138,20 @@ nav button {
 
 }
 
-.left button::before,
-.left button::after {
+.hero .left button::before {
     position: absolute;
     content: "";
-
     height: 1px;
-    background-color: black;
+    width: 125px;
+    background-color: rgb(243, 239, 239);
+    top: 50%;
+}
+.hero .left button::after{
+    position: absolute;
+    content: "";
+    height: 1px;
+    width: 1120px;
+    background-color: rgb(243, 239, 239);
     top: 50%;
 }
 
@@ -562,6 +568,7 @@ footer .container {
     color: #C5E9EA;
     text-decoration: none;
 }
+
 .footer-last img {
     width: 70px;
     height: 70px;
